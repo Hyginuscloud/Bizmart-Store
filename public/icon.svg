@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071b49" />
+      <stop offset="50%" stop-color="#0b1f4c" />
+      <stop offset="100%" stop-color="#1e1035" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded squircle with safe margin -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Outer Orbit Ring / Globe Grid -->
+  <circle cx="256" cy="256" r="170" fill="none" stroke="url(#purpleGrad)" stroke-width="8" stroke-dasharray="16 12" opacity="0.65" />
+  <ellipse cx="256" cy="256" rx="90" ry="170" fill="none" stroke="#3b82f6" stroke-width="5" opacity="0.4" />
+  <line x1="86" y1="256" x2="426" y2="256" stroke="#3b82f6" stroke-width="4" opacity="0.4" />
+  <line x1="106" y1="176" x2="406" y2="176" stroke="#3b82f6" stroke-width="3" opacity="0.3" />
+  <line x1="106" y1="336" x2="406" y2="336" stroke="#3b82f6" stroke-width="3" opacity="0.3" />
+
+  <!-- Shopping Cart integrated with Globe center -->
+  <g transform="translate(136, 136)">
+    <!-- Cart Handle & Basket Path -->
+    <path d="M12 24 H56 L94 164 H192 L228 68 H68" fill="none" stroke="url(#accentGrad)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Cart Interior Mesh / Global Node Grid -->
+    <path d="M102 110 H186" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.9" />
+    <path d="M112 70 H204" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.9" />
+    <line x1="130" y1="68" x2="120" y2="164" stroke="#ffffff" stroke-width="8" opacity="0.8" />
+    <line x1="170" y1="68" x2="164" y2="164" stroke="#ffffff" stroke-width="8" opacity="0.8" />
+
+    <!-- Wheels (Orange & Purple Glowing Nodes) -->
+    <circle cx="106" cy="204" r="22" fill="#f97316" />
+    <circle cx="106" cy="204" r="10" fill="#ffffff" />
+    
+    <circle cx="184" cy="204" r="22" fill="#8b5cf6" />
+    <circle cx="184" cy="204" r="10" fill="#ffffff" />
+    
+    <!-- Rising Sparkle / Global Star -->
+    <polygon points="196,16 204,36 224,44 204,52 196,72 188,52 168,44 188,36" fill="#f97316" />
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "GlobalBizMart - Bizmart Store",
+  "description": "A Global Marketplace in Your Neighbourhood. Shop Local, Sell Global with Products, Services, Short-Lets, Real Estate, Rides, and PayScrow Escrow Protection.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
